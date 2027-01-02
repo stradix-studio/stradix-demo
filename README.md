@@ -2,7 +2,7 @@
 
 Free sample track for Assetto Corsa (PC): the streets of Smolyan, Bulgaria, built from real map data.
 
-**Version 10.5:** 292 road signs, traffic lights with a large countdown, bus bays and more landmarks. [See what's new](https://stradix-studio.netlify.app/updates.html)
+**Version 10.5:** 292 road signs, traffic lights with a large countdown, bus bays and more landmarks. [See what's new](https://stradixstudio.com/updates.html)
 
 ## How to install
 
